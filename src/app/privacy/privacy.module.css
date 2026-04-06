@@ -1,0 +1,51 @@
+.container {
+  min-height: 100vh;
+  padding: 2rem 1.5rem;
+  background: #000;
+  color: #fff;
+}
+
+.content {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.back {
+  display: inline-block;
+  color: #888;
+  font-size: 0.875rem;
+  margin-bottom: 2rem;
+  transition: color 0.15s;
+}
+
+.back:hover {
+  color: #fff;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.updated {
+  color: #666;
+  font-size: 0.875rem;
+  margin-bottom: 2rem;
+}
+
+.section {
+  margin-bottom: 1.75rem;
+}
+
+.section h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.section p {
+  color: #aaa;
+  line-height: 1.6;
+  font-size: 0.975rem;
+}
