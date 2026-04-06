@@ -1,0 +1,71 @@
+.main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: #0a0a0a;
+  color: #ededed;
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+  background: #161616;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.email {
+  color: #a0a0a0;
+  font-size: 0.95rem;
+  margin: 0 0 0.25rem;
+}
+
+.name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0.5rem 0 0;
+}
+
+.bio {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin: 0.4rem 0 0;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.secondary {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: transparent;
+  color: #ededed;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.danger {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: none;
+  background: #7f1d1d;
+  color: #fef2f2;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
