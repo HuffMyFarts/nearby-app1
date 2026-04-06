@@ -1,0 +1,115 @@
+.main {
+  min-height: 100vh;
+  padding: 1.5rem;
+  background: #0a0a0a;
+  color: #ededed;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.navLink {
+  color: #a0a0a0;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.navLink:hover {
+  color: #ededed;
+}
+
+.actions {
+  margin-bottom: 1.5rem;
+}
+
+.locButton {
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: transparent;
+  color: #ededed;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.locStatus {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #a0a0a0;
+}
+
+.error {
+  color: #f87171;
+  font-size: 0.9rem;
+}
+
+.empty {
+  color: #a0a0a0;
+  font-size: 0.95rem;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card {
+  background: #161616;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.25rem;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.distance {
+  color: #a0a0a0;
+  font-size: 0.85rem;
+}
+
+.bio {
+  color: #aaa;
+  font-size: 0.875rem;
+  margin: 0 0 0.75rem;
+}
+
+.msgLink {
+  font-size: 0.85rem;
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.msgLink:hover {
+  text-decoration: underline;
+}

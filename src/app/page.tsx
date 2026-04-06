@@ -1,5 +1,4 @@
-"use client";
-
+import Link from "next/link";
 import styles from "./page.module.css";
 
 export default function Home() {
@@ -8,11 +7,14 @@ export default function Home() {
       <div className={styles.center}>
         <h1 className={styles.title}>Welcome to Nearby</h1>
         <p className={styles.description}>
-          You&apos;re all set! The app is ready and you&apos;ve passed the age verification.
-        </p>
-        <p className={styles.tagline}>
           Discover people nearby.
         </p>
+        <nav className={styles.nav}>
+          <Link href="/nearby" className={styles.navLink}>Nearby</Link>
+          <Link href="/messages" className={styles.navLink}>Messages</Link>
+          <Link href="/account" className={styles.navLink}>Account</Link>
+          <Link href="/login" className={styles.navLink}>Sign in</Link>
+        </nav>
       </div>
     </main>
   );
